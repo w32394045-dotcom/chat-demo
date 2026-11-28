@@ -50,7 +50,9 @@ Install it like an app: one icon, full screen, no browser chrome.
 |---|---|
 | Custom domain | <https://chat.xszx.cc.cd/> |
 | workers.dev | <https://chat-demo.w32394045.workers.dev/> |
-| GitHub Pages | <https://w32394045-dotcom.github.io/chat-demo/> |
+| GitHub Pages | <https://w32394045-dotcom.github.io/chat-demo/> (temporarily unavailable — GitHub account under review) |
+
+The custom domain and `workers.dev` both serve the **same build directly from Cloudflare Workers + KV**; GitHub Pages is only a mirror and the site does not depend on it.
 
 ## Install
 
@@ -90,8 +92,7 @@ cache-first for speed. The version currently running is printed at the bottom of
 
 ## Verification
 
-`tsc` clean · `oxlint` clean · 47 unit tests passing · all hosts serve identical bytes
-(HTML differs only by the Cloudflare analytics snippet).
+`tsc` clean · `oxlint` clean · 47 unit tests passing · the custom domain and `workers.dev` serve the same KV build (v0.3.6).
 
 ## License
 
