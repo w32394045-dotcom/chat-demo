@@ -14,7 +14,7 @@
 Chatting with an AI on a phone should not start with *open browser → type URL → find bookmark*.
 Install it like an app: one icon, full screen, no browser chrome.
 
-## What this build adds (v0.3.5)
+## What this build adds (v0.3.6)
 
 - **Two modes** — *Simple* keeps the original UI; *Geek* unlocks generation parameters,
   reasoning effort, safety level, stats and shortcuts.
@@ -37,6 +37,10 @@ Install it like an app: one icon, full screen, no browser chrome.
 - **Mobile settings** — labels and controls stack vertically instead of squeezing the label to
   one character per line; the section tabs wrap instead of being clipped; slider rows no longer
   show the same “reset” label twice.
+- **Code-block download with smart names** — every code block gets a download button. The model
+  is asked (through a system-prompt instruction) to put a file name after the language tag, so
+  the file is saved as `model-suggested-name.ext`; without a suggestion it falls back to
+  `model-xxxxxx.ext` random names.
 - **Mobile** — attachment sheet (camera / photos / files), bottom-sheet message editor with
   removable attachments; desktop inline editor also supports removing attachments.
 
@@ -76,8 +80,9 @@ cache-first for speed. The version currently running is printed at the bottom of
 
 | Version | Highlights |
 |---|---|
+| 0.3.6 | Code-block download with smart file names: `model-suggested-name.ext`, random `model-xxxxxx.ext` as fallback (file name requested from the model via a system-prompt instruction) |
+| 0.3.5 | Legacy-browser compat (Win7 / Chrome 80–109): polyfills for `Array.prototype.at`, `toReversed` / `toSorted`, `Object.hasOwn`, `AbortSignal.throwIfAborted`; render error boundary; mobile settings rows stack vertically |
 | 0.3.4 | Official-style thinking card, mobile scroll fixes, mobile settings layout, network-first SW navigations, version label |
-| 0.3.5 | Legacy-browser compat (Win7 / Chrome 80–109): polyfills for Array.prototype.at, 	oReversed/	oSorted, Object.hasOwn, AbortSignal.throwIfAborted; render error boundary; mobile settings rows stack vertically |
 | 0.3.3 | Unversioned IndexedDB open + 8 s timeout + auto fresh-DB fallback (fixes the “blocked by another tab” deadlock) |
 | 0.3.2 | Usage statistics / quotas, per-chat settings, edit sheet, context compression |
 | 0.3.0 | Simple / Geek modes, deepseek-flash & deepseek-v4-pro models, PWA packaging |
@@ -85,7 +90,7 @@ cache-first for speed. The version currently running is printed at the bottom of
 
 ## Verification
 
-`tsc` clean · `oxlint` clean · 45 unit tests passing · all hosts serve identical bytes
+`tsc` clean · `oxlint` clean · 47 unit tests passing · all hosts serve identical bytes
 (HTML differs only by the Cloudflare analytics snippet).
 
 ## License

@@ -1,4 +1,4 @@
-const CACHE = 'ds-chat-0.3.5';
+const CACHE = 'ds-chat-0.3.6';
 
 const PRECACHE = [
   './',
