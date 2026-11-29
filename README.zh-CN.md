@@ -58,9 +58,9 @@
 |---|---|
 | 自定义域名 | <https://chat.xszx.cc.cd/> |
 | workers.dev | <https://chat-demo.w32394045.workers.dev/> |
-| GitHub Pages | <https://w32394045-dotcom.github.io/chat-demo/>（暂不可用：GitHub 账号审核中） |
+| GitHub Pages | <https://w32394045-dotcom.github.io/chat-demo/> |
 
-站点文件由 **Cloudflare Workers + KV 直接提供**（自定义域名与 workers.dev 是同一份构建），不依赖 GitHub Pages；GitHub 只作为镜像。
+站点文件由 **Cloudflare Workers + KV 直接提供**（自定义域名与 workers.dev 是同一份构建）；GitHub Pages 是同一份构建的独立镜像，两边任意一个可用即可访问。
 
 ## 安装
 
@@ -84,7 +84,7 @@
 
 ## 校验
 
-`tsc` 零错误 · `oxlint` 零告警 · 47 个单元测试通过 · 自定义域名与 workers.dev 提供同一份 KV 构建（v0.3.6）。
+`tsc` 零错误 · `oxlint` 零告警 · 47 个单元测试通过 · 自定义域名、workers.dev 与 GitHub Pages 镜像均为同一份 v0.3.6 构建。
 
 ## 许可
 
