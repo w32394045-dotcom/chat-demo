@@ -14,7 +14,7 @@
 Chatting with an AI on a phone should not start with *open browser → type URL → find bookmark*.
 Install it like an app: one icon, full screen, no browser chrome.
 
-## What this build adds (v0.3.7)
+## What this build adds (v0.3.8)
 
 Merged from upstream v0.1.3 / v0.1.4 (features we were missing):
 
@@ -103,7 +103,7 @@ cache-first for speed. The version currently running is printed at the bottom of
 
 ## Verification
 
-`tsc` clean · `oxlint` clean · 47 unit tests passing · the custom domain, `workers.dev` and the GitHub Pages mirror all serve the same v0.3.7 build.
+`tsc` clean · `oxlint` clean · 50 unit tests passing · the custom domain, `workers.dev` and the GitHub Pages mirror all serve the same v0.3.8 build.
 
 ## License
 

@@ -5,7 +5,7 @@
 仅供学习 / 演示，**非 DeepSeek 官方发布**。
 
 - 上游：<https://github.com/deepseek-ai/chat-demo>（MIT，Copyright (c) 2026 DeepSeek）
-- 本站（v0.3.7）：<https://chat.xszx.cc.cd/>（Cloudflare Workers + KV 直出，GitHub Pages 仅镜像）
+- 本站（v0.3.8）：<https://chat.xszx.cc.cd/>（Cloudflare Workers + KV 直出，GitHub Pages 仅镜像）
 
 ## 相对上游 v0.1.4 的改动
 
