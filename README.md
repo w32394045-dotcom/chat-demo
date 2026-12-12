@@ -14,6 +14,17 @@
 Chatting with an AI on a phone should not start with *open browser → type URL → find bookmark*.
 Install it like an app: one icon, full screen, no browser chrome.
 
+## What this build adds (v0.3.7)
+
+Merged from upstream v0.1.3 / v0.1.4 (features we were missing):
+
+- **History import progress**: processed/total progress bar during ZIP import; survives closing and reopening settings
+- **Attachments with chats**: images in the history ZIP are restored alongside their conversations
+- **Oversized image handling**: historical images over 4096 px are downscaled and reuploaded before reuse
+- **Faster ZIP import**: streaming reads and batched processing, plus older-browser fixes for import, upload cancel, and mobile height
+
+All v0.3.6 / v0.3.5 / v0.3.4 custom features are preserved.
+
 ## What this build adds (v0.3.6)
 
 - **Two modes** — *Simple* keeps the original UI; *Geek* unlocks generation parameters,
@@ -92,7 +103,7 @@ cache-first for speed. The version currently running is printed at the bottom of
 
 ## Verification
 
-`tsc` clean · `oxlint` clean · 47 unit tests passing · the custom domain, `workers.dev` and the GitHub Pages mirror all serve the same v0.3.6 build.
+`tsc` clean · `oxlint` clean · 47 unit tests passing · the custom domain, `workers.dev` and the GitHub Pages mirror all serve the same v0.3.7 build.
 
 ## License
 
